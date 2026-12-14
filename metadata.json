@@ -1,0 +1,6 @@
+{
+  "name": "VerityHire",
+  "description": "Enterprise AI recruiting, quality-based candidate rating, practical assignment gating, and autonomous video interviewing platform with full system architecture blueprint.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
